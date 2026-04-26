@@ -19,7 +19,10 @@
 
 ### News and Current Affairs
 
-* 
+* [Valve officially confirm a new version of 'Steam Play' which includes a modified version of Wine](https://www.gamingonlinux.com/2018/08/valve-officially-confirm-a-new-version-of-steam-play-which-includes-a-modified-version-of-wine/), **Liam Dawe**, *Gaming on Linux*, 2018-08-21
+* [Microsoft has forked-up Windows 11, but there's one clear solution](https://www.laptopmag.com/laptops/windows-laptops/microsoft-has-forked-up-windows-11-but-theres-one-clear-solution), **Rael Hornby**, *Laptop Mag*, 2025-04-04
+* [Tested: Microsoft Recall can still capture credit cards and passwords, a treasure trove for crooks](https://www.theregister.com/2025/08/01/microsoft_recall_captures_credit_card_info/), **Avram Piltch**, *The Register*, 2025-08-01
+* [iOS 26's Liquid Glass Design Draws Criticism From Users](https://www.macrumors.com/2025/09/17/ios-26-liquid-glass-critiques/), **Juli Clover**, *MacRumors*, 2025-09-17
 
 ### Images
 
