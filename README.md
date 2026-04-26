@@ -26,6 +26,9 @@
 
 ### Images
 
-* 
+* [**The new laptop from the front**](https://tinyurl.com/linux-desktop-20-02), André Natta (CC BY 2.0)
+* [**Blue Screen of Death**](https://tinyurl.com/linux-desktop-20-05), Taber Andrew Bain (CC BY 2.0)
+* [**Ubuntu 6.06 Dapper**](https://tinyurl.com/linux-desktop-20-09), Manuel Cernuda (CC BY 2.0)
+* [**MacBook**](https://tinyurl.com/linux-desktop-20-13), i_yudai (CC BY 2.0)
 
 [Back to main talks repo](https://github.com/lisushka/talks)
