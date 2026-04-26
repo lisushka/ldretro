@@ -2,7 +2,7 @@
 
 ## Presentations
 
-*
+* **LinuxFest Northwest 2026**, 2026-04-26 (upcoming, CC BY-NC-SA 4.0)
 
 ## References
 
