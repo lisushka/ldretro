@@ -12,7 +12,7 @@
 * [LibreOffice](https://www.libreoffice.org/)
 * [FreeCAD](https://www.freecad.org/)
 * [Blender](https://www.blender.org/)
-  * [Blender Studio Films](https://studio.blender.org/films/)
+  * [Blender Open Movies](https://studio.blender.org/films/)
 * [Inkscape](https://inkscape.org/)
 * [GIMP](https://www.gimp.org/)
 * [Krita](https://krita.org/)
